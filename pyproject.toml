@@ -41,7 +41,7 @@ Issues = "https://github.com/mrinfinidy/qrcode-pretty/issues"
 [project.scripts]
 qrcode-pretty = "qrcode_pretty.entrypoint:main"
 
-[project.optional-dependencies]
+[dependency-groups]
 dev = [
   "pytest>=9.0.2"
 ]
